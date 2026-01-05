@@ -1,0 +1,454 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@700&display=swap");
+
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+    font-family: "Poppins", serif;
+}
+
+body {
+    background-color: rgb(1, 12, 36);
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 2rem auto;
+    padding: 0 0,5rem;
+    max-width: 1200px;
+}
+
+header img {
+    max-width: 60px;
+    height: auto;
+    display: block;
+    color: #eeeeee;
+}
+
+
+.navigation ul{
+    display: flex;
+    list-style-type: none;
+    gap: 2rem;
+}
+
+.navigation a {
+    text-decoration: none;
+    color: #00f7ff;
+}
+
+.navigation a:hover{
+    text-decoration: none;
+    color: #3300ff;
+}
+
+hr {
+    opacity: 15%;
+}
+
+.hero {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 5rem auto;
+    max-width: 1200px;
+}
+
+.arrow {
+    position: absolute;
+    transform: translateX(-5.5rem) translateY(1.5rem);
+}
+
+.herosub {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.name {
+    font-size: 3rem;
+    color: #eeeeee;
+}
+
+.title {
+    font-size: 4rem;
+    color: rgb(8, 139, 139);
+}
+
+.heroBtns {
+    display: flex;
+    gap: 1rem;
+    margin-top: 1.5rem;
+}
+
+.hireMe {
+    background-color: rgb(1, 136, 91);
+    color: #eeeeee;
+    border-radius: 24px;
+    text-decoration: none;
+    padding: 0.5rem 1.5rem;
+    text-shadow: 0px 4px 4px rgba(0, 0, 0, 0.5);
+}
+
+.cv { 
+    background-color: rgba(57, 62, 70, 0.75);
+    color: #eeeeee;
+    border-radius: 24px;
+    text-decoration: none;
+    padding: 0.5rem 1.5rem;
+    text-shadow: rgba(0, 0, 0, 0.5);
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    backdrop-filter: blur(4px);
+}
+
+.aboutDan {
+    margin: 5rem auto;
+    max-width: 1200px;
+    padding: 0 0.5rem;
+    color: #eeeeee;
+    justify-content: space-between;
+    align-items: center;
+    display: flex;
+    gap: 10rem;
+}
+
+.aboutDan img {
+    max-width: 400px;
+    height: auto;
+    border-radius: 16px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.works {
+    background-image: url(assets/svg/background.svg);
+    padding: 10rem 10rem;
+    margin: 5rem 0rem;
+}
+
+.worksContainer {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    align-items: left;
+    margin: 5rem auto;
+    max-width: 1200px;
+}
+
+.projectTitle {
+    display: flex;
+    align-items: center;
+    justify-content: left;
+    gap: 5px;
+    font-size: 2rem;
+}
+
+.aboutName {
+    color: #eeeeee;
+}
+
+.aboutTitle {
+    color: rgb(8, 139, 139);
+}
+
+.works ul {
+    display: flex;
+    list-style-type: none;
+    align-items: center;
+    justify-content: space-between;
+}
+
+
+.projectCard {
+    background-color: rgba(255, 255, 255, 0.1);
+    border-radius: 16px;
+    padding: 1rem;
+    width: 300px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    backdrop-filter: blur(4px);
+    color: #eeeeee;
+    text-align: center;
+}
+
+.projectCard img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+    margin-bottom: 1rem;
+}
+
+.projectCard a {
+    text-decoration: none;
+    color: #00f7ff;
+}
+
+.projectCard a:hover {
+    text-decoration: none;
+    color: #3300ff;
+}
+
+footer {
+    text-align: center;
+    padding: 2rem 0;
+    color: #eeeeee;
+    font-size: 0.9rem;
+}
+
+footer a {
+    text-decoration: none;
+    color: #00f7ff;
+}
+
+footer a:hover {
+    text-decoration: none;
+    color: #3300ff;
+}
+
+@media (max-width: 768px) {
+    .hero {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .aboutDan {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .works ul {
+        flex-direction: column;
+        gap: 2rem;
+    }
+}
+
+@media (max-width: 480px) {
+    header {
+        flex-direction: column;
+        gap: 1rem;
+    }
+
+    .navigation ul {
+        flex-direction: column;
+        gap: 1rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .heroBtns {
+        flex-direction: column;
+        gap: 1rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .works {
+        padding: 5rem 2rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .projectCard {
+        width: 100%;
+    }
+}
+
+@media (max-width: 480px) {
+    .arrow {
+        display: none;
+    }
+}
+
+@media (max-width: 480px) {
+    .title {
+        font-size: 2.5rem;
+    }
+
+    .name {
+        font-size: 2rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .aboutDan img {
+        max-width: 100%;
+    }
+}
+
+@media (max-width: 480px) {
+    .projectTitle {
+        justify-content: center;
+    }
+}
+
+@media (max-width: 480px) {
+    .worksContainer {
+        align-items: center;
+    }
+}
+
+@media (max-width: 480px) {
+    .aboutDan {
+        gap: 2rem;
+    }
+}
+
+@media (max-width: 480px) {
+    header img {
+        max-width: 50px;
+    }
+}
+
+@media (max-width: 480px) {
+    .hireMe, .cv {
+        padding: 0.5rem 1rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .projectCard {
+        padding: 0.5rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .worksContainer {
+        margin: 2rem auto;
+    }
+}
+
+@media (max-width: 480px) {
+    .aboutDan {
+        margin: 2rem auto;
+    }
+}   
+
+@media (max-width: 480px) {
+    .hero {
+        margin: 2rem auto;
+    }
+}      
+
+@media (max-width: 480px) {
+    header {
+        margin: 1rem auto;
+    }
+}
+
+.contactContainer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 5rem;
+    max-width: 1200px;
+    gap: 2rem;
+    flex-direction: column;
+}
+
+.contactTitle {
+    font-size: 2rem;
+    color: #eeeeee;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    margin-bottom: 10px;
+}
+
+.contact {
+    display: flex;
+    gap: 20rem;
+    align-items: center;
+    justify-content: center;
+    margin-right: 5rem;
+
+}
+
+.contact a, .contact h3 {
+    text-decoration: none;
+    color: #035457;
+    font-size: 1.2rem;
+}
+
+.EmailAndPhone {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+}
+
+.Discord {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    background-color: rgba(57, 62, 70, 0.5);
+    padding:  1rem;
+    border-radius: 50px;
+    backdrop-filter: blur(4px);
+    margin-top: 1rem;
+    margin-bottom: 1rem;
+    margin-right: 5rem;
+
+}
+
+.contact a:hover, .contact h3:hover {
+    text-decoration: none;
+    color: #054749;
+}
+
+@media (max-width: 768px) {
+    .contact {
+        flex-direction: column;
+        gap: 2rem;
+        margin-right: 0rem;
+    }
+
+    .DiscordAndGitHub {
+        margin-right: 0rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .contactContainer {
+        margin: 2rem;
+        gap: 1rem;
+    }
+
+    .contactTitle {
+        font-size: 1.5rem;
+    }
+
+    .contact a, .contact h3 {
+        font-size: 1rem;
+    }
+
+    .contact {
+        gap: 1rem;
+    }
+}
+
+.Discord img {
+    max-width: 30px;
+    height: auto;
+    display: block;
+    color: #eeeeee;
+
+}
+
+.footer {
+    color: #eeeeee;
+    padding: 2rem 0;
+    text-align: center;
+}
+
+@media (max-width: 1023px) {
+
+
+    
+}
